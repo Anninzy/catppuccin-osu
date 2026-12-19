@@ -31,8 +31,6 @@ See source files in `resources`, open with [Krita](https://krita.org).
 - [Spoo](https://osu.ppy.sh/community/forums/topics/2019099)
   - hitcircle
   - base of hitcircleoverlay
-  - cursor
-  - cursortrail
   - followpoint
   - reversearrow
   - spinnercircle
