@@ -34,8 +34,6 @@
 ## 💝 Thanks to
 
 - [Spoo](https://osu.ppy.sh/community/forums/topics/2019099)
-  - hitcircle
-  - hitcircleoverlay base
   - reversearrow
   - sfx
 - [Chevy](https://www.youtube.com/channel/UCYonnZSZPYSSJ1zwDRSj3Uw)
