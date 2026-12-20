@@ -1,4 +1,5 @@
 BUILD_DIR="build"
+
 BLANKS=(
   "default-0"
   "default-1"
@@ -11,7 +12,6 @@ BLANKS=(
   "default-8"
   "default-9"
   "hit300"
-  "sliderb"
   "sliderendcircle"
   "sliderscorepoint"
   "spinner-approachcircle"
@@ -21,22 +21,33 @@ BLANKS=(
   "spinner-spin"
   "star2"
 )
-MISSES=(
-  "hit0"
-  "sliderendmiss"
-  "slidertickmiss"
+
+CIRCLES=(
+  "hitcircle"
+  "sliderb"
 )
+
 FOLLOWPOINT_IN=1
 FOLLOWPOINT_DURATION=1
 FOLLOWPOINT_OUT=1
 out_index=$((FOLLOWPOINT_IN + FOLLOWPOINT_DURATION - 1))
 last_index=$((out_index + FOLLOWPOINT_OUT))
 
+MISSES=(
+  "hit0"
+  "sliderendmiss"
+  "slidertickmiss"
+)
+
 rm -r "$BUILD_DIR"
 mkdir -p "$BUILD_DIR"
 
 for sprite in "${BLANKS[@]}"; do
   cp resources/blank.png "$BUILD_DIR/$sprite.png"
+done
+
+for sprite in "${CIRCLES[@]}"; do
+  cp resources/circle.png "$BUILD_DIR/$sprite@2x.png"
 done
 
 for ((i = 0; i <= last_index; i++)); do
