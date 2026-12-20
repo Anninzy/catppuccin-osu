@@ -32,7 +32,6 @@
 ## 💝 Thanks to
 
 - [Spoo](https://osu.ppy.sh/community/forums/topics/2019099)
-  - reversearrow
   - sfx
 - [Chevy](https://www.youtube.com/channel/UCYonnZSZPYSSJ1zwDRSj3Uw)
   ([Album art](https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/76/08/50/76085027-aad7-ff2b-46fc-a6c44a50d168/artwork.jpg/632x632bb.webp))
