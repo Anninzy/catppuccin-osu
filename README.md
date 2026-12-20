@@ -1,6 +1,6 @@
 # Catppuccin for [osu!lazer](https://osu.ppy.sh)
 
-![Preview](assets/preview.png)
+![Preview](assets/preview.jpg)
 
 > [!TIP]
 > Add HUD elements from Settings -> Skin -> Skin layout editor... -> Gameplay
