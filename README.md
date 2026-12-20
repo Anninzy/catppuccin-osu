@@ -16,9 +16,7 @@
 ## Development
 
 - Design files go in `krita`
-  - Export to `src/<name>@2x.png` except for `judgement.kra`
-    - Toggle the color layers, red goes into `resources/miss.png`, the other two
-      colors follow the above convention
+  - Export to `src/<name>@2x.png` or `resources/<name>.png`
 - Files used in the build script go into `resources`
 - Files used in the `.osk` go into `src`
 - Files taken from other skins go into `vendor`
