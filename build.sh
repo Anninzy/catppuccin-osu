@@ -39,6 +39,19 @@ MISSES=(
   "slidertickmiss"
 )
 
+SILENTS=(
+  "sliderslide"
+  "slidertick"
+  "sliderwhistle"
+)
+
+declare -A HITSOUNDS=(
+  ["hit1"]="normal-hitclap"
+  ["hit2"]="drum-hitnormal normal-hitnormal soft-hitnormal"
+  ["hit3"]="soft-hitfinish"
+  ["hit4"]="drum-hitclap drum-hitfinish drum-hitwhistle normal-hitfinish normal-hitwhistle soft-hitclap soft-hitwhistle"
+)
+
 rm -r "$BUILD_DIR"
 mkdir -p "$BUILD_DIR"
 
@@ -60,6 +73,18 @@ done
 
 for sprite in "${MISSES[@]}"; do
   cp resources/miss.png "$BUILD_DIR/$sprite@2x.png"
+done
+
+for set in drum normal soft; do
+  for sound in "${SILENTS[@]}"; do
+    cp resources/silent.wav "$BUILD_DIR/$set-$sound.wav"
+  done
+done
+
+for type in "${!HITSOUNDS[@]}"; do
+  for sound in ${HITSOUNDS[$type]}; do
+    cp "resources/vendor/$type.wav" "$BUILD_DIR/$sound.wav"
+  done
 done
 
 cp src/* "$BUILD_DIR"

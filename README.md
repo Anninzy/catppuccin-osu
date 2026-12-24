@@ -24,9 +24,6 @@ https://github.com/user-attachments/assets/1b535252-17d7-4e0f-8786-24035e94d453
 
 ### TODO
 
-- [ ] SFX
-  - Unify file formats?
-  - Make my own?
 - [ ] Pre commit hook for ini/json/kra minify
 
 ### Build
@@ -48,9 +45,11 @@ https://github.com/user-attachments/assets/1b535252-17d7-4e0f-8786-24035e94d453
 
 ## 💝 Thanks to
 
+- [osu!](https://github.com/ppy/osu-resources/tree/master/osu.Game.Resources/Samples/Gameplay)
+  - combobreak, failsound, spinnerbonus, spinnerspin
 - [Spoo](https://osu.ppy.sh/community/forums/topics/2019099)
   - hitcircle & followpoint inspiration
-  - sfx
+  - hitsounds
 - [Syvatzia](https://osu.ppy.sh/users/19082107)
   - hiterrormeter inspiration
 - [Chevy](https://www.youtube.com/channel/UCYonnZSZPYSSJ1zwDRSj3Uw)
