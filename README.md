@@ -3,26 +3,23 @@
 https://github.com/user-attachments/assets/1b535252-17d7-4e0f-8786-24035e94d453
 
 > [!TIP]
-> Recommended: Settings -> Gameplay -> HUD -> HUD overlay visibility = Hide
-> during gameplay
-
-> [!TIP]
-> Edit the skin: Settings -> Skin -> Skin layout editor... -> Gameplay / Results
+> Settings -> Gameplay -> HUD -> HUD overlay visibility = Hide during gameplay
 
 > [!NOTE]
 > Remove `ScorePrefix` in `src/skin.ini` to show RPM
 
 ## Usage
 
-1. Download skin from Releases.
+1. Download skin from
+   [Releases](https://github.com/Anninzy/catppuccin-osu/releases/latest/download/Catppuccin.osk).
 2. Settings -> Maintenance -> Import files... -> /path/to/Catppuccin.osk
 
 ## Development
 
 - Design files go in `krita`
   - Export to `src/<name>@2x.png` or `resources/<name>.png`
-- Files used in the build script go into `resources`
-- Files used in the `.osk` go into `src`
+- Files used in `build.sh` go into `resources`
+- Files copied to `.osk` go into `src`
 - Files taken from other skins go into `vendor`
 
 ### TODO
@@ -34,7 +31,8 @@ https://github.com/user-attachments/assets/1b535252-17d7-4e0f-8786-24035e94d453
 
 ### Build
 
-- 7zz
+- Dependencies
+  - 7zz
 
 ```bash
 ./build.sh
