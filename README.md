@@ -3,7 +3,11 @@
 ![Preview](assets/preview.jpg)
 
 > [!TIP]
-> Add HUD elements from Settings -> Skin -> Skin layout editor... -> Gameplay
+> Recommended: Settings -> Gameplay -> HUD -> HUD overlay visibility = Hide
+> during gameplay
+
+> [!TIP]
+> Edit the skin: Settings -> Skin -> Skin layout editor... -> Gameplay / Results
 
 > [!NOTE]
 > Remove `ScorePrefix` in `src/skin.ini` to show RPM
@@ -21,13 +25,29 @@
 - Files used in the `.osk` go into `src`
 - Files taken from other skins go into `vendor`
 
+### TODO
+
+- [ ] SFX
+  - Unify file formats?
+  - Make my own?
+- [ ] Preview with a gif/video
+- [ ] Pre commit hook for ini/json/kra minify
+
+### Build
+
+- 7zz
+
 ```bash
 ./build.sh
 ```
 
+### Note
+
+- y86 hides the playfield arrows pixel perfectly
+
 ### Known Issues
 
-- [ ] Unable to use `krita --export` as it doesn't work with vector layers.
+- Unable to use `krita --export` as it doesn't work with vector layers.
 
 ## 💝 Thanks to
 
