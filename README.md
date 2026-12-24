@@ -1,6 +1,6 @@
 # Catppuccin for [osu!lazer](https://osu.ppy.sh)
 
-![Preview](assets/preview.jpg)
+https://github.com/user-attachments/assets/1b535252-17d7-4e0f-8786-24035e94d453
 
 > [!TIP]
 > Recommended: Settings -> Gameplay -> HUD -> HUD overlay visibility = Hide
@@ -30,7 +30,6 @@
 - [ ] SFX
   - Unify file formats?
   - Make my own?
-- [ ] Preview with a gif/video
 - [ ] Pre commit hook for ini/json/kra minify
 
 ### Build
