@@ -18,7 +18,7 @@ jobs:
       - name: Install dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install 7zip
+          sudo apt-get install 7zip-standalone
 
       - name: Build
         run: bash build.sh
